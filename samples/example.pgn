@@ -1,0 +1,9 @@
+[Event "Example game"]
+[Site "Local"]
+[Date "2026.12.10"]
+[Round "1"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+
+1. e4 e5 2. Nf3 Nc6 *
